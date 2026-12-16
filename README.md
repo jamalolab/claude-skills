@@ -1,6 +1,6 @@
 # Claude Skills for Motion & Video
 
-A collection of free [Agent Skills](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview) for Claude that turn a script or an idea into finished motion work: kinetic typography, explainer reels, mascot ads, documentaries and AI-video prompts. Arabic (RTL) and English.
+A collection of free [Agent Skills](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview) for Claude that turn a script or an idea into finished motion work: kinetic typography, explainer reels, mascot ads and documentaries. Arabic (RTL) and English.
 
 Built by **[jamalo lab](https://github.com/jamalolab)**, a motion designer, and tested on real client and portfolio projects.
 
@@ -27,12 +27,6 @@ Built by **[jamalo lab](https://github.com/jamalolab)**, a motion designer, and 
 |---|---|---|
 | [`explainer-reel-2-5d`](skills/explainer-reel-2-5d) | 2.5D vertical explainer reel: cut-out characters, 3D camera with depth of field, word-by-word captions | After Effects, Python |
 | [`pixel-rpg-reel`](skills/pixel-rpg-reel) | Retro pixel-RPG reel where you are the character: HUD, XP, quest log, dialogue box, LEVEL UP | After Effects, Python, Node |
-
-### AI video prompts (no install)
-
-| Skill | What it makes |
-|---|---|
-| [`seedance-interactive-prompt`](skills/seedance-interactive-prompt) | Turns a one-line shot idea into a full cinematic Seedance 2.0 prompt |
 
 ### Creative workflow
 
@@ -87,7 +81,7 @@ Found a bug or have an improvement? [Open an issue](https://github.com/jamalolab
 
 ## بالعربي
 
-مجموعة سكيلات مجانية لـ Claude بتحوّل الفكرة أو السكريبت لشغل موشن جاهز: كاينتك تايبوغرافي، ريلز شرح 2.5D، إعلانات ماسكوت، وثائقيات، وبرومبتات فيديو AI. بتدعم العربي والإنجليزي.
+مجموعة سكيلات مجانية لـ Claude بتحوّل الفكرة أو السكريبت لشغل موشن جاهز: كاينتك تايبوغرافي، ريلز شرح 2.5D، إعلانات ماسكوت، ووثائقيات. بتدعم العربي والإنجليزي.
 
 **التركيب:** انسخ مجلد السكيل لـ `~/.claude/skills/` (أو `C:\Users\<اسمك>\.claude\skills\` عالويندوز)، أو اضغطه zip وارفعه من إعدادات Claude ← Skills. بعدها افتح جلسة جديدة واطلب يلي بدك ياه بكلامك.
 

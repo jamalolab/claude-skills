@@ -33,7 +33,6 @@ Built by **[jamalo lab](https://github.com/jamalolab)**, a motion designer, and 
 | Skill | What it makes |
 |---|---|
 | [`seedance-interactive-prompt`](skills/seedance-interactive-prompt) | Turns a one-line shot idea into a full cinematic Seedance 2.0 prompt |
-| [`seedance-shotlist-director`](skills/seedance-shotlist-director) | Turns a script into a numbered, editable HTML shotlist with a Seedance 2.0 prompt per shot |
 
 ### Creative workflow
 

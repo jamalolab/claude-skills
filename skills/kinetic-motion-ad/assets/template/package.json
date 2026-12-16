@@ -1,0 +1,28 @@
+{
+  "name": "kinetic-motion-ad",
+  "private": true,
+  "scripts": {
+    "audio": "node tools/build-audio.mjs",
+    "studio": "remotion studio src/index.ts",
+    "stills": "node tools/stills.mjs",
+    "render:landscape": "remotion render src/index.ts Landscape out/landscape_raw.mp4 --codec h264 --crf 16 --timeout=120000",
+    "render:vertical": "remotion render src/index.ts Vertical out/vertical_raw.mp4 --codec h264 --crf 16 --timeout=120000",
+    "finish": "node tools/finish.mjs"
+  },
+  "dependencies": {
+    "@fontsource/alexandria": "^5.1.0",
+    "@fontsource/almarai": "^5.1.0",
+    "@fontsource/jetbrains-mono": "^5.1.0",
+    "@fontsource/space-grotesk": "^5.1.0",
+    "@remotion/bundler": "4.0.548",
+    "@remotion/cli": "4.0.548",
+    "@remotion/renderer": "4.0.548",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "^5.8.0"
+  }
+}

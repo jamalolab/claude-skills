@@ -1,0 +1,31 @@
+{
+  "name": "kinetic-type-video-project",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "postinstall": "node tools/fonts.mjs",
+    "fonts": "node tools/fonts.mjs",
+    "preview": "remotion studio src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "render:land": "remotion render src/index.ts KineticLandscape out/landscape.mp4 --codec h264 --crf 17",
+    "render:vert": "remotion render src/index.ts KineticVertical out/vertical.mp4 --codec h264 --crf 17",
+    "music": "node tools/music.mjs",
+    "whisper:install": "npm install --no-save @huggingface/transformers@3.8.1",
+    "transcribe": "node tools/transcribe.mjs",
+    "silences": "node tools/silences.mjs",
+    "sheet": "node tools/sheet.mjs",
+    "finish": "node tools/finish.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/archivo": "5.3.0",
+    "@fontsource/jetbrains-mono": "5.3.0",
+    "@remotion/cli": "4.0.300",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.300"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "typescript": "5.6.3"
+  }
+}

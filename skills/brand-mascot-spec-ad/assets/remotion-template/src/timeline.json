@@ -1,0 +1,50 @@
+{
+  "fps": 30,
+  "total": 780,
+  "scenes": {
+    "intro": [0, 96],
+    "title": [86, 192],
+    "deal1": [180, 262],
+    "deal2": [254, 322],
+    "deal3": [314, 412],
+    "collage": [402, 478],
+    "rider": [472, 574],
+    "door": [564, 650],
+    "end": [644, 780]
+  },
+  "transitions": {
+    "intro": "slash",
+    "title": "shatter",
+    "deal1": "speedlines",
+    "deal2": "speedlines",
+    "deal3": "speedlines",
+    "collage": "maskwipe",
+    "rider": "speedlines",
+    "door": "maskwipe"
+  },
+  "hits": {
+    "introLand": 62,
+    "titleWords": [98, 114, 134],
+    "logo": 158,
+    "priceLand": [232, 292, 370],
+    "collage": 440,
+    "riderKey": 519,
+    "subKey": 615,
+    "cta": 680
+  },
+  "priceHiddenUntil": [null, null, 352],
+  "timer": [196, 590, 644],
+  "vo": [[0, 96], [1, 192], [2, 262], [3, 322], [4, 352], [5, 410], [6, 480], [7, 576], [8, 656]],
+  "voSeg": [[0, 1.97], [2.56, 4.57], [5.11, 6.67], [7.1, 7.72], [8.35, 9.51], [9.93, 11.71], [12.13, 14.91], [15.25, 17.52], [17.96, 20.11]],
+  "sfx": [
+    [2, "shimmer", 0.35], [27, "zip", 0.7], [44, "whoosh", 0.6], [62, "impact", 0.9], [82, "slash", 0.9], [90, "slash", 0.6],
+    [98, "pop", 0.5], [114, "pop", 0.5], [134, "impact", 0.6], [150, "zip", 0.6], [158, "impact", 1.0], [180, "shatter", 0.8],
+    [196, "whoosh", 0.5], [214, "tick", 0.45], [232, "ching", 0.7], [236, "pop", 0.8], [250, "whoosh", 0.8], [256, "zip", 0.5],
+    [274, "tick", 0.45], [292, "ching", 0.6], [296, "pop", 0.8], [310, "whoosh", 0.8], [316, "zip", 0.5], [356, "tick", 0.45],
+    [370, "ching", 0.8], [374, "pop", 0.9], [378, "impact", 0.6], [400, "whoosh", 0.8], [412, "pop", 0.5], [416, "pop", 0.4],
+    [420, "pop", 0.5], [440, "impact", 0.7], [452, "riser", 0.8], [468, "riser", 0.6], [474, "impact", 0.9], [476, "moto", 0.9],
+    [519, "pop", 0.6], [562, "whoosh", 0.8], [590, "shimmer", 0.9], [615, "ching", 0.5], [640, "whoosh", 0.8], [648, "impact", 0.9],
+    [660, "shimmer", 0.6], [680, "pop", 0.7]
+  ],
+  "beat": { "bpm": 128, "start": 90, "breakAt": [452, 474], "stop": 760 }
+}

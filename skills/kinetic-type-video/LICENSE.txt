@@ -1,0 +1,6 @@
+MIT License. See the LICENSE file at the root of the repository:
+https://github.com/jamalolab/claude-skills/blob/main/LICENSE
+
+Third-party software and fonts are not included in this folder and keep their
+own licences. See THIRD_PARTY_NOTICES.md. Remotion in particular may require a
+paid company licence: https://remotion.dev/license

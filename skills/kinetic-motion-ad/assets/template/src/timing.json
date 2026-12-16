@@ -1,0 +1,12 @@
+{
+  "fps": 60,
+  "bpm": 120,
+  "beats": {
+    "hook": 4,
+    "problem": 3,
+    "prompt": 6,
+    "results": 6,
+    "product": 3,
+    "end": 6
+  }
+}

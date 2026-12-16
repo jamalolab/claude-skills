@@ -1,0 +1,23 @@
+# dependencies and build output
+node_modules/
+out/
+build/
+dist/
+*.log
+
+# renders and heavy media made while testing
+*.mp4
+*.mov
+*.aep
+*.prproj
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# secrets
+.env
+.env.*

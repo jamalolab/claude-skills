@@ -1,0 +1,11 @@
+MIT License. See the LICENSE file at the root of the repository:
+https://github.com/jamalolab/claude-skills/blob/main/LICENSE
+
+You are free to use, edit and share this skill, its template and its guides,
+and to sell or publish the videos you make with them.
+
+You are responsible for your own use of third-party tools, including their
+licenses and fees (Remotion, image and video generators, voice tools, music),
+and for having the rights to any brand, trademark, logo, product image, voice
+or music used in your videos. Unofficial work that shows a real brand must be
+clearly labelled as such. Nothing in this product is legal advice.
